@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LeGiOn\\Desktop\\\u043F\u0430\u043B\u0456\u0442\u0454\u0445\\\u0410\u041F laba_4.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3A26B2E3-782B-4B9F-BB1D-BFD4E7D55BF5}|\u0410\u041F laba_4.4\\\u0410\u041F laba_4.4.vcxproj|C:\\Users\\LeGiOn\\Desktop\\\u043F\u0430\u043B\u0456\u0442\u0454\u0445\\\u0410\u041F laba_4.4\\\u0410\u041F laba_4.4\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3A26B2E3-782B-4B9F-BB1D-BFD4E7D55BF5}|\u0410\u041F laba_4.4\\\u0410\u041F laba_4.4.vcxproj|solutionrelative:\u0410\u041F laba_4.4\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1328,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 65,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Users\\LeGiOn\\Desktop\\\u043F\u0430\u043B\u0456\u0442\u0454\u0445\\\u0410\u041F laba_4.4\\\u0410\u041F laba_4.4\\Source.cpp",
+              "RelativeDocumentMoniker": "\u0410\u041F laba_4.4\\Source.cpp",
+              "ToolTip": "C:\\Users\\LeGiOn\\Desktop\\\u043F\u0430\u043B\u0456\u0442\u0454\u0445\\\u0410\u041F laba_4.4\\\u0410\u041F laba_4.4\\Source.cpp",
+              "RelativeToolTip": "\u0410\u041F laba_4.4\\Source.cpp",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T12:43:21.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
